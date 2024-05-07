@@ -7,6 +7,9 @@
  *
  * 			libetc.h: Pad Interface
  */
+
+#include <sys/types.h>
+
 extern int PadIdentifier;
 /*
  * PAD I/O (SIO Pad)

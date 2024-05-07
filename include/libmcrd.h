@@ -6,7 +6,6 @@
 /*
  * $PSLibId: Run-time Library Release 4.7$
  */
-#include <kernel.h>
 
 typedef void (*MemCB)( long cmds, long rslt );
 

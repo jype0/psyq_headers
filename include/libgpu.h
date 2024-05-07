@@ -61,6 +61,9 @@
  *		 color	CLUT	CLUT	DIRECT
  */
 
+#include <sys/types.h>
+#include <libgte.h>
+
 /*
  *	Externals
  */

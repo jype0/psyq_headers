@@ -56,6 +56,9 @@
  *	CdlReadS	-		status
  *	--------------------------------------------------------------
  */
+
+#include <sys/types.h>
+
 /*
  * CD-ROM Basic System
  */

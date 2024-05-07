@@ -12,6 +12,10 @@
  *	All rights reserved.
  */
 
+#include <sys/types.h>
+#include <libgs.h>
+#include <libgte.h>
+
 #define GsUNIT_TERM	0xffffffff	/* Primitive terminater */
 
 #define GsUNIT_DIV1	(1<<24)		/*  2 x  2 divide */
