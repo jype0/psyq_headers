@@ -14,6 +14,10 @@
  * Copyright (C) 1993 by Sony Corporation All rights Reserved 
  */
 
+#include <sys/types.h>
+#include <libgpu.h>
+#include <libgte.h>
+
 #ifndef NULL
 #define NULL 0
 #endif

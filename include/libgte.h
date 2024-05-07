@@ -14,7 +14,7 @@
  *$Id: libgte.h,v 1.34 1997/06/25 05:31:00 oka Exp $
  */
 
-
+#include <sys/types.h>
 
 /*
  * Geometry Structures:

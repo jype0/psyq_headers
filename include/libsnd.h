@@ -15,8 +15,6 @@
  * $PSLibId: Run-time Library Release 4.1$
  */
 
-#include <sys/types.h>
-
 /*
  * Macro 
  */
